@@ -1,0 +1,18 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ISP Automation Suite" verbose="1">
+    <listeners>
+        <listener class-name="com.isp.automation.tests.ScreenshotListener"/>
+    </listeners>
+
+    <!-- Quick check:  mvn test -Dgroups=smoke   (or run only this <test> block) -->
+    <test name="Full regression">
+        <classes>
+            <class name="com.isp.automation.tests.LoginTest"/>
+            <class name="com.isp.automation.tests.PlanTest"/>
+            <class name="com.isp.automation.tests.CustomerTest"/>
+            <class name="com.isp.automation.tests.ComplaintTest"/>
+            <class name="com.isp.automation.tests.EmployeeTest"/>
+            <class name="com.isp.automation.tests.PaymentTest"/>
+        </classes>
+    </test>
+</suite>
